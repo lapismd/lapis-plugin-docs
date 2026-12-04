@@ -14,7 +14,7 @@ plugin runtime. A Docs note is a `*.doc.md` Markdown file with YAML front matter
 under a configurable vault root. The filesystem is authoritative. The plugin
 registers a `docs/note` projection, a movable Docs sidebar tree, exclusive
 `docs-document` file views, note reading modes, cards, and FSRS review. Coding
-practice is out of scope. Hosted CI uses the same pinned image and blocking
+practice is out of scope. [Runtime](runtime.md) defines how the document workspace inherits the host theme. Hosted CI uses the same pinned image and blocking
 lanes as Tasks and Notebook.
 
 The supported first-party intake uses registry Design Core `0.13.4`, Mira
