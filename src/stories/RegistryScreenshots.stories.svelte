@@ -124,6 +124,18 @@
   play={async ({ canvasElement }) => {
     await waitForReady(canvasElement);
     await openSchemaHarness(canvasElement);
+    const surface = canvasElement.querySelector<HTMLElement>(".docs-workspace")!;
+    const hostColor = document.createElement("div");
+    hostColor.hidden = true;
+    hostColor.style.backgroundColor = "var(--background)";
+    surface.append(hostColor);
+    try {
+      expect(getComputedStyle(surface).backgroundColor).toBe(
+        getComputedStyle(hostColor).backgroundColor,
+      );
+    } finally {
+      hostColor.remove();
+    }
   }}
 >
   {#snippet template()}
