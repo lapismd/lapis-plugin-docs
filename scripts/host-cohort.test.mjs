@@ -14,8 +14,8 @@ const semver = createRequire(
 const workflow = YAML.parse(read(".github/workflows/ci.yml"));
 
 test("the public host cohort admits the supported registry graph and excludes incompatible legacy peers", () => {
-  for (const [name, supported, legacy] of [
-    ["@lapis-notes/api", "0.6.6", "0.2.8"],
+  for (const [name, supported, legacy, development = supported] of [
+    ["@lapis-notes/api", "0.6.6", "0.2.8", "0.6.22"],
     ["@lapismd/design-core", "0.13.7", "0.12.1"],
     ["@lapismd/mira", "0.2.0", "0.1.4"],
     ["@lapismd/mira-editor", "0.0.5", "0.0.4"],
@@ -29,7 +29,8 @@ test("the public host cohort admits the supported registry graph and excludes in
       `${name}: unsupported legacy floor`,
     );
     assert(
-      semver.satisfies(supported, pkg.devDependencies[name]),
+      semver.satisfies(development, pkg.devDependencies[name]) &&
+        semver.satisfies(development, pkg.peerDependencies[name]),
       `${name}: development acceptance uses the public cohort`,
     );
   }
