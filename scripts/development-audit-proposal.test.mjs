@@ -44,13 +44,15 @@ describe("exact disabled development HIGH proposal", () => {
       ).toBeLessThanOrEqual(48 * 60 * 60 * 1000);
     }
   });
-  it("binds actual manifest, lock and workspace without changing them", () => {
-    for (const [path, field] of [
-      ["package.json", "manifestSha256"],
-      ["pnpm-lock.yaml", "lockSha256"],
-      ["pnpm-workspace.yaml", "workspaceSha256"],
-    ])
-      expect(proposal.bindings[field]).toBe(hash(read(path)));
+  it("preserves the disabled proposal's historical dependency bindings", () => {
+    const receipt = JSON.parse(
+      read("scripts/fixtures/development-high-blocked-decision.json"),
+    );
+    expect(proposal.bindings).toMatchObject({
+      manifestSha256: receipt.manifestSha256,
+      lockSha256: receipt.lockSha256,
+      workspaceSha256: hash(read("pnpm-workspace.yaml")),
+    });
     expect(proposal.bindings.sourceSha).toBe(
       "b9d3dace06f6eab9e72ac265c2b926f9cad9a2cc",
     );

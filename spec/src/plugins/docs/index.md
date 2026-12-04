@@ -5,6 +5,9 @@ and Vitest4 development cohort and exclude fixed advisory ranges. The genuine
 LPD-SPEC-018 minor intake changes public host compatibility: API 0.6.6, Core 0.13.4,
 Mira 0.2, repaired Editor 0.0.5 and Svelte 5.56.10, with Node 22.12+. Legacy host
 combinations are no longer advertised; full and production audits stay distinct.
+The development catalog consumes API 0.6.22 and UI 0.2.8 to exercise the
+patched i18next peer. Tailwind uses the Vite-compatible 4.3.5 cohort. This
+development refresh preserves published peer ranges.
 
 `@lapis-notes/lapis-plugin-docs` owns the first-party external Docs catalog and
 plugin runtime. A Docs note is a `*.doc.md` Markdown file with YAML front matter
@@ -69,7 +72,7 @@ contracts and every normal validation and publication gate remain independent.
   "importers": {
     ".": {
       "specifier": "0.13.7",
-      "version": "0.13.7(svelte@5.56.10)(tailwindcss@4.1.12)"
+      "version": "0.13.7(svelte@5.56.10)(tailwindcss@4.3.5)"
     }
   },
   "policySha256": "a2723a9eb60f2e64b845adbfece1d5fba7bab4117d4ec4fa3e8c5b016cae9052"

@@ -183,7 +183,7 @@ contracts and every normal validation and publication gate remain independent.
   "importers": {
     ".": {
       "specifier": "0.13.7",
-      "version": "0.13.7(svelte@5.56.10)(tailwindcss@4.1.12)"
+      "version": "0.13.7(svelte@5.56.10)(tailwindcss@4.3.5)"
     }
   },
   "policySha256": "a2723a9eb60f2e64b845adbfece1d5fba7bab4117d4ec4fa3e8c5b016cae9052"
@@ -191,3 +191,7 @@ contracts and every normal validation and publication gate remain independent.
 ```
 
 <!-- dependency-intake:core-development:end -->
+
+The dependency lock resolves patched ws, cross-spawn, DOMPurify and i18next.
+The development Tailwind cohort avoids the affected tar dependency. Both
+required audits continue to cover the complete resolved graphs.
