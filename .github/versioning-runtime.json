@@ -14,7 +14,7 @@
   "formatterPolicy": "unconfigured",
   "workspacePolicy": {
     "schemaVersion": 1,
-    "sha256": "df3d1ee0fca2291e5af8226380d80a146bc4beb059395cb8c2fef1a4cac74b5b",
+    "sha256": "b38e60cf2544063cfbbb0625660d418c87f2446dfdb8e9ee16e114008a03dc05",
     "developmentOverride": {
       "dependency": "@lapismd/design-core",
       "series": "0.13",

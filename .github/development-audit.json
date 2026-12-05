@@ -1,40 +1,5 @@
 {
   "schemaVersion": 2,
   "repository": "lapismd/lapis-plugin-docs",
-  "approvals": [
-    {
-      "advisory": "GHSA-gcqx-w48m-w2h4",
-      "package": "deepmerge",
-      "version": "4.3.1",
-      "severity": "low",
-      "path": ".>@sveltejs/vite-plugin-svelte>deepmerge",
-      "scope": "development-only",
-      "vulnerableRange": ">=4.2.0 <=4.3.1",
-      "patchedRange": "<0.0.0",
-      "sourceSha": "4d5b4811a854eb9d3520acee93d64579df9b00b0",
-      "manifestSha256": "fef8f073445c2c412df8563d60d5862aa5dc037eb9ce49e296d415761c3b6b92",
-      "lockSha256": "091fbc8ffe2dc16a37802d9cc647c21a2ccd5027065311a7a85c5415b1e86b30",
-      "approvedAt": "2026-11-16T18:28:00.586Z",
-      "expiresAt": "2026-11-21T00:00:00.000Z",
-      "authority": "delegated-operator",
-      "record": "spec/records/2026-11-16-readiness-development-decision.md"
-    },
-    {
-      "advisory": "GHSA-fc5q-39xc-vjpf",
-      "package": "picomatch",
-      "version": "4.0.7",
-      "severity": "high",
-      "path": ".>@changesets/cli>@changesets/config>picomatch",
-      "scope": "development-only",
-      "vulnerableRange": "<=4.0.7",
-      "patchedRange": "<0.0.0",
-      "sourceSha": "b9d3dace06f6eab9e72ac265c2b926f9cad9a2cc",
-      "manifestSha256": "8ad3ac03857d58e2a8e7e0dfceb30e440be88fb813f257dab0449ce75c03f65c",
-      "lockSha256": "a019cce6da1e76375faf9569d38bd2ef17585bab12d453626a9974e027702df9",
-      "approvedAt": "2026-11-18T13:30:52.633Z",
-      "expiresAt": "2026-11-19T00:00:00.000Z",
-      "authority": "explicit-user",
-      "record": "spec/records/2026-11-18-development-high-decision.md"
-    }
-  ]
+  "approvals": []
 }
