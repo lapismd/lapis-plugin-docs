@@ -8,6 +8,11 @@ const proposal = JSON.parse(
   read(".github/development-audit-high-proposal.json"),
 );
 const active = JSON.parse(read(".github/development-audit.json"));
+const historical = JSON.parse(
+  read(
+    "scripts/fixtures/development-audit-policy-before-security-20261205.json",
+  ),
+);
 const workflow = YAML.parse(read(".github/workflows/ci.yml"));
 const hash = (value) => createHash("sha256").update(value).digest("hex");
 const pin = "63e64958e9b271d36feba06a162ee02b079a3206";
@@ -51,7 +56,11 @@ describe("exact disabled development HIGH proposal", () => {
     expect(proposal.bindings).toMatchObject({
       manifestSha256: receipt.manifestSha256,
       lockSha256: receipt.lockSha256,
-      workspaceSha256: hash(read("pnpm-workspace.yaml")),
+      workspaceSha256: hash(
+        read(
+          "scripts/fixtures/development-audit-workspace-before-security-20261205.yaml",
+        ),
+      ),
     });
     expect(proposal.bindings.sourceSha).toBe(
       "b9d3dace06f6eab9e72ac265c2b926f9cad9a2cc",
@@ -169,12 +178,16 @@ describe("exact disabled development HIGH proposal", () => {
     expect(release).not.toMatch(/run\("pnpm",\s*\["audit"/u);
     expect(release).toContain('run("npm", ["audit", "signatures"]');
   });
-  it("retains existing LOW policy separately", () => {
+  it("retains the historical LOW decision separately from the clean current policy", () => {
+    expect(active.approvals).toEqual([]);
+    expect(hash(read("pnpm-workspace.yaml"))).not.toBe(
+      proposal.bindings.workspaceSha256,
+    );
     expect(
-      active.approvals.filter((entry) => entry.severity === "low"),
+      historical.approvals.filter((entry) => entry.severity === "low"),
     ).toHaveLength(1);
     expect(
-      active.approvals.find((entry) => entry.severity === "low"),
+      historical.approvals.find((entry) => entry.severity === "low"),
     ).toMatchObject({
       advisory: "GHSA-gcqx-w48m-w2h4",
       severity: "low",

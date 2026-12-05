@@ -11,3 +11,9 @@ remain unchanged. No ignore or authority transfer is added. The Node24 recipe,
 CLI executable inputs and Core development selector are unchanged; rebind its
 workspace digest with the exact pinned shared source utility. Complete source
 checks, runtime guard, tests, build and Storybook run in GitHub CI.
+
+The first hosted unit run passed114 and failed2 historical-policy assertions.
+Their original exact decision and workspace inputs are now frozen as explicit
+fixtures; all original advisory, source, authority, expiry and blocked-outcome
+assertions remain. The current policy must additionally have zero approvals
+and the changed workspace must not match the old authorization graph.
