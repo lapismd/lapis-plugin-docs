@@ -63,6 +63,7 @@ const preview: Preview = {
           "Specification",
           [
             "Specification governance",
+            "Dependency automation",
             "Plugins",
             ["Docs", ["Notes", "Runtime", "Cards"]],
             "Verification",

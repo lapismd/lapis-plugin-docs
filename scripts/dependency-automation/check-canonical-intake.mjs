@@ -1,3 +1,4 @@
+import { checkWorkspaceIntake } from "./check-workspace-intake.mjs";
 import { readFileSync, realpathSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { isDeepStrictEqual as equal } from "node:util";
@@ -334,6 +335,11 @@ export function verifyDocsCanonicalIntake({
   return facts;
 }
 export function checkDocsCanonicalIntake(root = process.cwd()) {
+  if (
+    JSON.parse(readFileSync(resolve(root, policyPath), "utf8"))
+      .schemaVersion === 2
+  )
+    return checkWorkspaceIntake(root);
   const read = (path) => {
     const target = resolve(root, path);
     if (realpathSync(target) !== target) fail("non-regular source path");
@@ -396,5 +402,5 @@ if (
   import.meta.url === pathToFileURL(resolve(process.argv[1])).href
 ) {
   checkDocsCanonicalIntake();
-  console.log("Docs Core canonical intake matches actual source facts.");
+  console.log("Docs canonical intake matches actual source facts.");
 }

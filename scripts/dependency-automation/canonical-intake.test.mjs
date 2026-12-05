@@ -13,10 +13,7 @@ const fixture = JSON.parse(
   ),
 );
 const policyBytes = readFileSync(
-  new URL(
-    "../../.github/dependency-automation/canonical-intake.json",
-    import.meta.url,
-  ),
+  new URL("../fixtures/core-intake-policy.json", import.meta.url),
   "utf8",
 );
 const chapters = JSON.parse(policyBytes).chapters;
@@ -67,10 +64,8 @@ function supplementary(files) {
         null,
         2,
       ) + "\n",
-    "scripts/host-cohort.test.mjs":
-      `["@lapismd/design-core", "${bindings.version}", "legacy"]\n`,
-    "spec/records/2026-11-18-development-high-proposal.md":
-      `Source ${stable.sourceSha}\nManifest ${bindings.manifestSha256}\nLock ${bindings.lockSha256}\nWorkspace ${bindings.workspaceSha256}\n`,
+    "scripts/host-cohort.test.mjs": `["@lapismd/design-core", "${bindings.version}", "legacy"]\n`,
+    "spec/records/2026-11-18-development-high-proposal.md": `Source ${stable.sourceSha}\nManifest ${bindings.manifestSha256}\nLock ${bindings.lockSha256}\nWorkspace ${bindings.workspaceSha256}\n`,
   };
 }
 function input() {
@@ -89,10 +84,7 @@ function input() {
       ...Object.keys(supplementaryDocuments),
     ],
     baseDocuments: Object.fromEntries(
-      chapters.map((p) => [
-        p,
-        document(docsCoreFacts(before, policyBytes), p),
-      ]),
+      chapters.map((p) => [p, document(docsCoreFacts(before, policyBytes), p)]),
     ),
     documents: Object.fromEntries(
       chapters.map((p) => [p, document(docsCoreFacts(files, policyBytes), p)]),
