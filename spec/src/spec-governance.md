@@ -150,10 +150,10 @@ receipt remains historical until the changed closure has actual hosted proof.
 
 ## Shared dependency workflow
 
-| ID           | Requirement                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| LPD-SPEC-020 | Compatible Core development intake MUST retain public peer contracts and registry coordinates, verify source-owned policy and exact current catalog facts in two managed chapters, and run the independent offline guard in ordinary quality/check lanes outside specification exemptions. Only a forward0.13 patch may change the development pin, matching override and mechanical lock closure. Named audit evidence, the exact public-host tuple and the mapped `Core<version>, runtime versions` token MAY receive only guard-derived graph-hash or Core-version substitutions; public compatibility evidence, source identity, authority, approval, expiry and all other bytes MUST remain unchanged. Unrelated source/catalog changes MUST fail. |
-| LPD-SPEC-021 | Successful existing CI/npm and Pages workflows MAY send a completion hint only through the reviewed immutable coordinator implementation and its matching source policy. Verification MUST precede App minting and final dispatch; candidate code/artifacts/caches, callback self-triggers and inherited secrets MUST remain excluded. Source activation and every audit, functional, publication and ownership gate remain separate.                                                                                                                                                                                                                                                                                                                   |
+| ID           | Requirement                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| LPD-SPEC-020 | Compatible first-party registry patch intake MUST cover every active importer, retain public peer contracts and immutable package metadata, bind accurate full-graph facts to source-owned slots and run the offline functional guard outside specification exemptions. Unrelated first-party edges, stale facts, manual prose, unsupported scope and incompatible deltas MUST fail. Historical audit decisions remain bound to their original graph and authority; no approval transfers to a changed graph. Frozen installation, audit, normal CI and publication gates remain required. |
+| LPD-SPEC-021 | Successful existing CI/npm and Pages workflows MAY send a completion hint only through the reviewed immutable coordinator implementation and its matching source policy. Verification MUST precede App minting and final dispatch; candidate code/artifacts/caches, callback self-triggers and inherited secrets MUST remain excluded. Source activation and every audit, functional, publication and ownership gate remain separate.                                                                                                                                                      |
 
 Core0.13.7, runtime versions and public peers remain unchanged; version guarding
 retains the reviewed development-coordinate workspace digest.
@@ -170,31 +170,23 @@ Existing LOW acceptance and every other gate remain; no approval transfers.
 These managed facts describe only the Core development catalog. Public runtime
 contracts and every normal validation and publication gate remain independent.
 
-<!-- dependency-intake:core-development:start -->
+<!-- dependency-intake:framework-registry:start -->
 
-```json
-{
-  "schemaVersion": 1,
-  "kind": "development-dependency-intake",
-  "dependency": "@lapismd/design-core",
-  "version": "0.13.7",
-  "peer": "^0.13.4",
-  "integrity": "sha512-oJXRalyUybTYYK1wJG++zaEQk2GoRgt4GubMKXmQaSSBTH5senGHxT3dBlvMnKAH0MzpMhlRcDMhCtTGvjPZ0w==",
-  "importers": {
-    ".": {
-      "specifier": "0.13.7",
-      "version": "0.13.7(svelte@5.56.10)(tailwindcss@4.3.5)"
-    }
-  },
-  "policySha256": "a2723a9eb60f2e64b845adbfece1d5fba7bab4117d4ec4fa3e8c5b016cae9052"
-}
-```
+Current registry dependency coordinates; qualification remains separate.
 
-<!-- dependency-intake:core-development:end -->
+Manifest, peer and integrity facts SHA256: `a35da65ebd2c509657287901c81c109b33b6053a3decd467b577982ae074da47`.
+
+<!-- dependency-intake:framework-registry:end -->
 
 The dependency lock resolves patched ws, cross-spawn, DOMPurify and i18next.
 The development Tailwind cohort avoids the affected tar dependency. Both
 required audits continue to cover the complete resolved graphs.
+
+The all-first-party workspace policy supersedes the historical Core-only
+preparation profile. Existing audit proposals, approvals, expiry and graph
+bindings stay historical and immutable; a current audit cannot inherit them
+without its normal exact-graph authorization. Canonical facts describe the
+current registry graph without changing peer promises or release authority.
 
 The development graph resolves patched minimatch11.0.10 through a bounded
 registry override. Retired deepmerge and picomatch approvals are removed from

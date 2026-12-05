@@ -1,8 +1,25 @@
 {
-  "schemaVersion": 1,
-  "kind": "single-development-dependency",
+  "schemaVersion": 2,
+  "kind": "workspace-dependency-intake",
   "repository": "lapismd/lapis-plugin-docs",
-  "dependency": "@lapismd/design-core",
-  "slot": "core-development",
-  "chapters": ["spec/src/plugins/docs/index.md", "spec/src/spec-governance.md"]
+  "slot": "framework-registry",
+  "dependencies": [
+    "@lapis-notes/api",
+    "@lapis-notes/file-explorer",
+    "@lapis-notes/markdown",
+    "@lapis-notes/search",
+    "@lapis-notes/ui",
+    "@lapis-notes/workspace",
+    "@lapismd/design-core",
+    "@lapismd/mira",
+    "@lapismd/mira-editor",
+    "@lapismd/spec-validator"
+  ],
+  "manifests": ["package.json"],
+  "chapters": [
+    "spec/src/plugins/docs/index.md",
+    "spec/src/spec-governance.md",
+    "spec/src/dependency-automation.md"
+  ],
+  "lockClosure": "registry-transitives"
 }

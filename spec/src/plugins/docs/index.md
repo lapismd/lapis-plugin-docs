@@ -59,24 +59,10 @@ package/runtime0.3.0, host contracts and Docs behavior remain unchanged.
 These managed facts describe only the Core development catalog. Public runtime
 contracts and every normal validation and publication gate remain independent.
 
-<!-- dependency-intake:core-development:start -->
+<!-- dependency-intake:framework-registry:start -->
 
-```json
-{
-  "schemaVersion": 1,
-  "kind": "development-dependency-intake",
-  "dependency": "@lapismd/design-core",
-  "version": "0.13.7",
-  "peer": "^0.13.4",
-  "integrity": "sha512-oJXRalyUybTYYK1wJG++zaEQk2GoRgt4GubMKXmQaSSBTH5senGHxT3dBlvMnKAH0MzpMhlRcDMhCtTGvjPZ0w==",
-  "importers": {
-    ".": {
-      "specifier": "0.13.7",
-      "version": "0.13.7(svelte@5.56.10)(tailwindcss@4.3.5)"
-    }
-  },
-  "policySha256": "a2723a9eb60f2e64b845adbfece1d5fba7bab4117d4ec4fa3e8c5b016cae9052"
-}
-```
+Current registry dependency coordinates; qualification remains separate.
 
-<!-- dependency-intake:core-development:end -->
+Manifest, peer and integrity facts SHA256: `a35da65ebd2c509657287901c81c109b33b6053a3decd467b577982ae074da47`.
+
+<!-- dependency-intake:framework-registry:end -->

@@ -1,6 +1,7 @@
 # Summary
 
 - [Specification governance](spec-governance.md)
+- [Dependency automation](dependency-automation.md)
 - [Plugins](plugins/index.md)
   - [Plugins / Docs](plugins/docs/index.md)
     - [Plugins / Docs / Notes](plugins/docs/notes.md)
