@@ -99,7 +99,7 @@
     "@fontsource-variable/dm-sans": "^5.2.8",
     "@fontsource-variable/source-code-pro": "5.2.7",
     "@lapis-notes/api": "0.6.22",
-    "@lapis-notes/file-explorer": "0.2.8",
+    "@lapis-notes/file-explorer": "0.2.12",
     "@lapis-notes/markdown": "0.3.2",
     "@lapis-notes/search": "0.1.12",
     "@lapis-notes/ui": "0.2.8",
