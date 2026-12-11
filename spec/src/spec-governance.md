@@ -204,3 +204,8 @@ their historical decisions, source identity and expiry remain unchanged. No
 advisory ignore or renewed approval is introduced. The existing Node24 version
 recipe, CLI bytes and Core override scope remain unchanged; its workspace
 binding records the independently reviewed security override.
+
+LPD-SPEC-002 requires the source-owned version-runtime qualification to match
+the reviewed Core development series. The current Notes host cohort qualifies
+Core0.16 patches from0.16.0; recipe commands, CLI bytes and workspace digest
+remain bound by the existing shared guard.

@@ -9,6 +9,7 @@ const receipt = {
   facts: "9c7269db9b213bc69707854138e48d6ec60c3f72d1cf2a055171b9b3dd8fad25",
   paths: [
     ".changeset/current-notes-host-cohort.md",
+    ".github/versioning-runtime.json",
     "package.json",
     "pnpm-lock.yaml",
     "pnpm-workspace.yaml",
@@ -17,6 +18,7 @@ const receipt = {
     "scripts/dependency-automation/reviewed-notes-host-cohort.test.mjs",
     "scripts/fixtures/reviewed-notes-host-cohort.json.gz",
     "scripts/host-cohort.test.mjs",
+    "scripts/versioning-runtime.test.mjs",
     "spec/records/2026-12-11-current-notes-host-cohort.md",
     "spec/src/dependency-automation.md",
     "spec/src/plugins/docs/index.md",
@@ -51,7 +53,7 @@ const receipt = {
     "spec/src/plugins/docs/index.md":
       "8d8fe4ddef6576de5d5cb8fcf1ce2e7fd281a3f49ed6dcd8ed0925c20da8098e",
     "spec/src/spec-governance.md":
-      "5f8970647355d65d25f7d8f6bed28677f06636e2cd4d4b38f10528d4c24342df",
+      "b4115a3aa78a024575fef42637e43534927574cb216715901c21cf35ae4e2ff8",
     "spec/src/dependency-automation.md":
       "9b2f8d065ebd6ecb4ee226e56f95cbe8df3b58f8ec80aca5f3bdce9092031aba",
   },
