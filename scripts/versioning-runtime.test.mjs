@@ -91,13 +91,17 @@ test("the workspace binding admits only the reviewed Core development coordinate
   assert.equal(q.formatterPolicy, "unconfigured");
   assert.deepEqual(q.workspacePolicy.developmentOverride, {
     dependency: "@lapismd/design-core",
-    series: "0.13",
-    minimumPatch: 4,
+    series: "0.16",
+    minimumPatch: 0,
   });
   const source = read("pnpm-workspace.yaml").toString();
   const selected = JSON.parse(read("package.json")).devDependencies[
     "@lapismd/design-core"
   ];
+  assert.equal(
+    selected.split(".").slice(0, 2).join("."),
+    q.workspacePolicy.developmentOverride.series,
+  );
   const needle = '  "@lapismd/design-core": "' + selected + '"';
   assert.equal(source.split(needle).length, 2);
   assert.equal(

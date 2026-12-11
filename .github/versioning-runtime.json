@@ -17,8 +17,8 @@
     "sha256": "b38e60cf2544063cfbbb0625660d418c87f2446dfdb8e9ee16e114008a03dc05",
     "developmentOverride": {
       "dependency": "@lapismd/design-core",
-      "series": "0.13",
-      "minimumPatch": 4
+      "series": "0.16",
+      "minimumPatch": 0
     }
   }
 }

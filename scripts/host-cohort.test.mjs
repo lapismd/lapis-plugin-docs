@@ -12,17 +12,26 @@ const semver = createRequire(
   ),
 )("semver");
 const workflow = YAML.parse(read(".github/workflows/ci.yml"));
+const sourceLock = YAML.parse(read("pnpm-lock.yaml"));
 
 test("the public host cohort admits the supported registry graph and excludes incompatible legacy peers", () => {
-  for (const [name, supported, legacy, development = supported] of [
-    ["@lapis-notes/api", "0.6.6", "0.2.8", "0.6.22"],
-    ["@lapismd/design-core", "0.13.7", "0.12.1"],
-    ["@lapismd/mira", "0.2.0", "0.1.4"],
-    ["@lapismd/mira-editor", "0.0.5", "0.0.4"],
+  for (const [name, supported, legacy] of [
+    ["@lapis-notes/api", ["0.6.6", "0.11.0"], "0.2.8"],
+    ["@lapismd/design-core", ["0.13.7", "0.16.0"], "0.12.1"],
+    ["@lapismd/mira", ["0.2.0"], "0.1.4"],
+    ["@lapismd/mira-editor", ["0.0.5"], "0.0.4"],
   ]) {
-    assert(
-      semver.satisfies(supported, pkg.peerDependencies[name]),
-      `${name}: supported public floor`,
+    for (const floor of supported)
+      assert(
+        semver.satisfies(floor, pkg.peerDependencies[name]),
+        `${name}: supported public floor ${floor}`,
+      );
+    const development =
+      sourceLock.importers["."].devDependencies[name].version.split("(")[0];
+    assert.equal(
+      JSON.parse(read(`node_modules/${name}/package.json`)).version,
+      development,
+      `${name}: installed version matches source lock`,
     );
     assert(
       !semver.satisfies(legacy, pkg.peerDependencies[name]),

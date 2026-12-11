@@ -13,22 +13,18 @@ import {
   verifyImmutablePackages,
 } from "./workspace-catalog.mjs";
 import { forwardPatch, narrowsRange } from "./registry-range.mjs";
+import { reviewedNotesHostCohort } from "./reviewed-notes-host-cohort.mjs";
 
 const fail = (reason) => {
   throw Error(`Docs workspace intake: ${reason}`);
 };
-export function verifyWorkspaceTransition({
-  before,
-  files,
-  old,
-  facts,
-  changedFiles,
-  baseDocuments,
-  documents,
-}) {
+export function verifyWorkspaceTransition(data) {
+  const { before, files, old, facts, changedFiles, baseDocuments, documents } =
+    data;
   const policy = expectedPolicy;
   verifyImmutablePackages(policy, before, files, old, facts);
   if (equal(old, facts)) return;
+  if (reviewedNotesHostCohort(data)) return;
   const allowed = new Set([
     ...policy.manifests,
     "pnpm-lock.yaml",
@@ -126,6 +122,9 @@ export function checkWorkspaceIntake(
   }
   const baseline = verifyCanonicalIntake({ read: previous });
   verifyWorkspaceTransition({
+    sourceSha: previous.sourceSha,
+    policyBytes: read(policyPath),
+    basePolicyBytes: previous(policyPath),
     before,
     files,
     old: baseline.facts,
