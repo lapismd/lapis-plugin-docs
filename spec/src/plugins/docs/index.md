@@ -61,8 +61,7 @@ contracts and every normal validation and publication gate remain independent.
 
 <!-- dependency-intake:framework-registry:start -->
 
-Current registry dependency coordinates; qualification remains separate.
-
-Manifest, peer and integrity facts SHA256: `a35da65ebd2c509657287901c81c109b33b6053a3decd467b577982ae074da47`.
+Dependency versions and integrity are verified from manifests and lockfiles.
+Routine version updates do not require changes to this specification contract.
 
 <!-- dependency-intake:framework-registry:end -->

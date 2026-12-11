@@ -69,6 +69,7 @@ export default defineConfig(tableRequirements(), {
       },
     },
     specFirst: {
+      dependencyUpdates: true,
       mode: "mapped",
       canonicalPattern:
         "^spec/src/(?:plugins/(?:index|docs/(?:index|notes|runtime|cards))|spec-governance|dependency-automation)\\.md$",
