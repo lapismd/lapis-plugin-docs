@@ -7,7 +7,11 @@ Mira 0.2, repaired Editor 0.0.5 and Svelte 5.56.10, with Node 22.12+. Legacy hos
 combinations are no longer advertised; full and production audits stay distinct.
 The development catalog consumes API 0.6.22 and UI 0.2.8 to exercise the
 patched i18next peer. Tailwind uses the Vite-compatible 4.3.5 cohort. This
-development refresh preserves published peer ranges.
+development refresh preserves published peer ranges. The current released Notes
+cohort is an additional supported host family under LPD-SPEC-018. Its File
+Explorer, UI, Workspace and API MUST be qualified together, with strict public
+archive and App-backed acceptance. Earlier supported public floors remain valid;
+the exact reviewed graph and qualification live in the source migration record.
 
 `@lapis-notes/lapis-plugin-docs` owns the first-party external Docs catalog and
 plugin runtime. A Docs note is a `*.doc.md` Markdown file with YAML front matter
