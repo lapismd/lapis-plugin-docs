@@ -57,7 +57,7 @@ export default defineConfig(tableRequirements(), {
     },
     packageManifest: {
       name: "@lapis-notes/lapis-plugin-docs",
-      version: "0.3.0",
+      version: "0.3.1",
       privateAllowed: false,
       portableDependencies: true,
       manifestPath: "manifest.json",

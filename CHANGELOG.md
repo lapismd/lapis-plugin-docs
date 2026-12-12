@@ -1,5 +1,11 @@
 # @lapis-notes/lapis-plugin-docs
 
+## 0.3.1
+
+### Patch Changes
+
+- a45cddd: Support the current released Notes API and Design Core host cohort while retaining the previously qualified host families.
+
 ## 0.3.0
 
 ### Minor Changes
